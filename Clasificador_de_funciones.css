@@ -1,0 +1,35 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    max-width: 480px;
+    margin: 21px auto 20px;
+    padding-right: 4px;
+    background: #f0f0f0;
+    position: relative;
+    left: -2px;
+    top: 1px;
+}
+
+.caja {
+    background: #fff;
+    border: 1px solid #000;
+    padding: 12px;
+    margin-bottom: 8px;
+}
+
+button {
+    width: 100%;
+    padding: 8px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+#ggb-contenedor {
+    width: 100%;
+    min-height: 280px;
+}

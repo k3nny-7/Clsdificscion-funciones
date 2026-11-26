@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Clasificador de Funciones</title>
+    <link rel="stylesheet" href="Clasificador_de_funciones.css">
+    <script src="https://www.geogebra.org/apps/deployggb.js"></script>
+</head>
+
+<body>
+    <h1>Clasificador de Funciones</h1>
+
+    <div class="caja">
+        <p>b = <span id="b">0</span> | c = <span id="c">0</span></p>
+        <button id="boton">Generar / Cambiar</button>
+        <p>Función: <strong id="func">f(x) = 0</strong></p>
+    </div>
+
+    <div class="caja"><b>LINEAL:</b> <span id="lineal">-</span></div>
+    <div class="caja"><b>AFÍN:</b> <span id="afin">-</span></div>
+    <div class="caja"><b>CONSTANTE:</b> <span id="constante">-</span></div>
+    <div class="caja"><b>SIN FUNCIÓN:</b> <span id="sinFunc">-</span></div>
+
+    <div class="caja">
+        <p><b>GeoGebra:</b></p>
+        <div id="ggb-contenedor"></div>
+    </div>
+
+    <div class="caja">
+        <a href="https://www.geogebra.org/classic" target="_blank">GeoGebra Clásico</a><br><br>
+        <input type="file" id="archivo" accept=".ggb">
+        <p id="nombreArchivo"></p>
+    </div>
+
+    <script src="Clasificador_de_funciones.js"></script>
+</body>
+
+</html>
